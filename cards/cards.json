@@ -1669,6 +1669,82 @@
 		"artUrl": "https://artvee.com/dl/soiree-champetre-dans-loberhasli",
 		"mtgCardBuilderId": 630171
 	},
+	"0203": {
+		"name": "Coeurl",
+		"nickname": "Felidar Sentry",
+		"contributor": "KolaghanStorm",
+		"artist": "Thomas Ricci",
+		"artName": "Hushano of the West Wall",
+		"artUrl": "https://artrhino.artstation.com/projects/qQOeRn",
+		"mtgCardBuilderId": 631376
+	},
+	"0204": {
+		"name": "Tale of Tinúviel",
+		"nickname": "Triumphant Ascension",
+		"contributor": "KolaghanStorm",
+		"artist": "Thomas Ricci",
+		"artName": "Reaching heaven again.",
+		"artUrl": "https://artrhino.artstation.com/projects/58Q18g",
+		"mtgCardBuilderId": 631381
+	},
+	"0205": {
+		"name": "The Unicomplex",
+		"nickname": "Forgotten Ruins",
+		"contributor": "KolaghanStorm",
+		"artist": "Anthony Catillaz",
+		"artName": "Ancient Ruins",
+		"artUrl": "https://www.artstation.com/artwork/0anPgV",
+		"mtgCardBuilderId": 640128
+	},
+	"0206": {
+		"name": "Vincent Valentine // Galian Beast",
+		"nickname": "Caroz, Solitary Killer // Caroz, Leader of the Hunt",
+		"contributor": "KolaghanStorm",
+		"artist": "Anthony Catillaz",
+		"artName": "Witcher Hunts",
+		"artUrl": "https://www.artstation.com/artwork/5vGL3E",
+		"mtgCardBuilderId": 648449,
+		"backArtist": "Sandara Tang",
+		"backArtName": "Werewolves",
+		"backArtUrl": "https://sandara.artstation.com/projects/180N5o",
+		"backMtgCardBuilderId": 648449
+	},
+	"0207": {
+		"name": "Deny the Witch",
+		"nickname": "Deny the Witch",
+		"contributor": "KolaghanStorm",
+		"artist": "Anthony Catillaz",
+		"artName": "Bonfire Witch",
+		"artUrl": "https://www.artstation.com/artwork/L454mA",
+		"mtgCardBuilderId": 648462
+	},
+	"0208": {
+		"name": "Kyoshi Island Plaza",
+		"nickname": "Gateway to the Hidden Realm",
+		"contributor": "KolaghanStorm",
+		"artist": "Anthony Catillaz",
+		"artName": "Tomb Raider Exploring",
+		"artUrl": "https://www.artstation.com/artwork/vDVa0Y",
+		"mtgCardBuilderId": 648471
+	},
+	"0209": {
+		"name": "Be'lakor, the Dark Master",
+		"nickname": "K'laros, Demonic Overseer",
+		"contributor": "KolaghanStorm",
+		"artist": "Anthony Catillaz",
+		"artName": "Diablo villain",
+		"artUrl": "https://www.artstation.com/artwork/8BWJYx",
+		"mtgCardBuilderId": 648481
+	},
+	"0210": {
+		"name": "SOLDIER Military Program",
+		"nickname": "Battlefield Training",
+		"contributor": "KolaghanStorm",
+		"artist": "Ferencz Eisenhut",
+		"artName": "Battle of Zenta",
+		"artUrl": "https://en.wikipedia.org/wiki/File:Battle_of_Zenta_by_Ferencz_Eisenhut.jpg",
+		"mtgCardBuilderId": 655178
+	},
 	"T0001": {
 		"name": "Alien (TWHO 2)",
 		"contributor": "cgregory",

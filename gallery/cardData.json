@@ -80,6 +80,12 @@
     "image": "https://madelson.github.io/universes-within-collection/cards/Battlefield%20Improvisation.png"
   },
   {
+    "oracleId": "3690ca72-c925-42ab-acc2-7cc1fda05789",
+    "name": "Be'lakor, the Dark Master",
+    "nickname": "K'laros, Demonic Overseer",
+    "image": "https://madelson.github.io/universes-within-collection/cards/Be%27lakor%2C%20the%20Dark%20Master.png"
+  },
+  {
     "oracleId": "776aa036-08aa-4fa0-82bd-c09e6e3e2c5e",
     "name": "Bessie, the Doctor's Roadster",
     "nickname": "Kanakht's Grim Caravan",
@@ -196,6 +202,12 @@
     "backImage": "https://madelson.github.io/universes-within-collection/cards/Ifrit%2C%20Warden%20of%20Inferno.png"
   },
   {
+    "oracleId": "00d1596a-c3e2-4109-86da-388934a0c652",
+    "name": "Coeurl",
+    "nickname": "Felidar Sentry",
+    "image": "https://madelson.github.io/universes-within-collection/cards/Coeurl.png"
+  },
+  {
     "oracleId": "175c76c8-f36c-4948-aaa8-0208eac5f0d3",
     "name": "Continue?",
     "nickname": "Revitalizing Assist",
@@ -245,6 +257,11 @@
     "name": "Deadpool, Trading Card",
     "nickname": "Xantcha, Traitor to Phyrexia",
     "image": "https://madelson.github.io/universes-within-collection/cards/Deadpool%2C%20Trading%20Card.png"
+  },
+  {
+    "oracleId": "ddff34d8-715b-4d6a-8ced-7ff5c4c911bc",
+    "name": "Deny the Witch",
+    "image": "https://madelson.github.io/universes-within-collection/cards/Deny%20the%20Witch.png"
   },
   {
     "oracleId": "654d84bb-f801-4d03-898c-78952f1c5a73",
@@ -563,6 +580,12 @@
     "image": "https://madelson.github.io/universes-within-collection/cards/Knuckles%20the%20Echidna.png"
   },
   {
+    "oracleId": "c0cdc333-6c5a-401c-9810-220d2027f2fe",
+    "name": "Kyoshi Island Plaza",
+    "nickname": "Gateway to the Hidden Realm",
+    "image": "https://madelson.github.io/universes-within-collection/cards/Kyoshi%20Island%20Plaza.png"
+  },
+  {
     "oracleId": "59154c04-6bc5-4b95-af1f-6de5fed05649",
     "name": "Legolas's Quick Reflexes",
     "nickname": "Hallar's Quick Reflexes",
@@ -823,6 +846,12 @@
     "image": "https://madelson.github.io/universes-within-collection/cards/Sister%20of%20Silence.png"
   },
   {
+    "oracleId": "3e2034ee-adc5-4a24-9605-c9722bf813c1",
+    "name": "SOLDIER Military Program",
+    "nickname": "Battlefield Training",
+    "image": "https://madelson.github.io/universes-within-collection/cards/SOLDIER%20Military%20Program.png"
+  },
+  {
     "oracleId": "cd68cc31-12fd-48ff-b37b-bccfe4172974",
     "name": "Sonic Screwdriver",
     "nickname": "Voltaic Sphere",
@@ -922,6 +951,12 @@
     "name": "Synth Infiltrator",
     "nickname": "Makeshift Metamorph",
     "image": "https://madelson.github.io/universes-within-collection/cards/Synth%20Infiltrator.png"
+  },
+  {
+    "oracleId": "bce30bc5-b059-42bb-a9a4-5886f5607160",
+    "name": "Tale of Tinúviel",
+    "nickname": "Triumphant Ascension",
+    "image": "https://madelson.github.io/universes-within-collection/cards/Tale%20of%20Tin%C3%BAviel.png"
   },
   {
     "oracleId": "ac46f435-5b25-4b46-b89f-175bca81b9ad",
@@ -1032,6 +1067,12 @@
     "image": "https://madelson.github.io/universes-within-collection/cards/The%20Twelfth%20Doctor.png"
   },
   {
+    "oracleId": "b38fcf9a-464a-432a-b13c-9a206d52dcd9",
+    "name": "The Unicomplex",
+    "nickname": "Forgotten Ruins",
+    "image": "https://madelson.github.io/universes-within-collection/cards/The%20Unicomplex.png"
+  },
+  {
     "oracleId": "acfe54b3-10e3-4fdb-b874-d39fde96c40a",
     "name": "Through the Forest Gate",
     "image": "https://madelson.github.io/universes-within-collection/cards/Through%20the%20Forest%20Gate.png"
@@ -1093,6 +1134,13 @@
     "name": "Vault 13: Dweller's Journey",
     "nickname": "Sorin's Search for Avacyn",
     "image": "https://madelson.github.io/universes-within-collection/cards/Vault%2013_%20Dweller%27s%20Journey.png"
+  },
+  {
+    "oracleId": "f40e6bbf-1fed-4ec5-869d-18c2dd396d14",
+    "name": "Vincent Valentine // Galian Beast",
+    "nickname": "Caroz, Solitary Killer // Caroz, Leader of the Hunt",
+    "image": "https://madelson.github.io/universes-within-collection/cards/Vincent%20Valentine.png",
+    "backImage": "https://madelson.github.io/universes-within-collection/cards/Galian%20Beast.png"
   },
   {
     "oracleId": "aeee8308-76aa-4ed5-b7b2-04fb9e29c676",

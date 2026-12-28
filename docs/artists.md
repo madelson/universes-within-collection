@@ -7,6 +7,7 @@ These artists have granted permission for their works to be used to make cards f
 | [Anthony Catillaz](https://www.artstation.com/darkmoonarts) | |
 | [Bachzim](https://www.artstation.com/bachzim) | |
 | [Charles R. Knight](https://en.wikipedia.org/wiki/Charles_R._Knight) | |
+| [Ferencz Eisenhut](https://en.wikipedia.org/wiki/Franz_Eisenhut) | |
 | [Florian Herold](https://www.artstation.com/faherold) | |
 | [Francisco de Goya](https://en.wikipedia.org/wiki/Francisco_Goya) | |
 | [Gabriel Lory the Younger](https://en.wikipedia.org/wiki/Gabriel_Lory_the_Younger) | |
